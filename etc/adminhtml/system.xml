@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_OrderNumberFormat – System Configuration.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-order-number-format
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="smc_ordernumber" translate="label" sortOrder="330" showInDefault="1">
+            <label>Order Number Format</label>
+            <tab>smcstylus</tab>
+            <resource>SMCstylus_OrderNumberFormat::settings</resource>
+            <group id="general" translate="label" sortOrder="10" showInDefault="1">
+                <label>Numbering</label>
+                <field id="digits" translate="label comment" type="text" sortOrder="10" showInDefault="1" canRestore="1">
+                    <label>Number of Digits</label>
+                    <validate>required-entry validate-digits validate-number-range number-range-4-12</validate>
+                    <backend_model>SMCstylus\OrderNumberFormat\Model\Config\Backend\Digits</backend_model>
+                    <comment>Digits of the counter in order, invoice, shipment and credit memo numbers (4 to 12, Magento default 9). The store prefix comes before them. Applies to new numbers only; existing numbers do not change.</comment>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>

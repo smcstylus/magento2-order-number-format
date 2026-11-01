@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_OrderNumberFormat – Admin Menu Configuration.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-order-number-format
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="SMCstylus_OrderNumberFormat::section" title="Order Number Format" module="SMCstylus_OrderNumberFormat"
+             parent="SMCstylus_MainCore::root" sortOrder="330" resource="Magento_Backend::admin"/>
+        <add id="SMCstylus_OrderNumberFormat::settings" title="Settings" module="SMCstylus_OrderNumberFormat"
+             parent="SMCstylus_OrderNumberFormat::section" action="adminhtml/system_config/edit/section/smc_ordernumber"
+             sortOrder="331" resource="SMCstylus_OrderNumberFormat::settings"/>
+        <add id="SMCstylus_OrderNumberFormat::about" title="About" module="SMCstylus_OrderNumberFormat"
+             parent="SMCstylus_OrderNumberFormat::section" action="smcordernumber/about/index"
+             sortOrder="332" resource="SMCstylus_OrderNumberFormat::about"/>
+    </menu>
+</config>

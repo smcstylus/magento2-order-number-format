@@ -1,0 +1,15 @@
+SMCstylus Order Number Format - About,SMCstylus Formato numero ordine - Informazioni
+SMCstylus Modules,Moduli SMCstylus
+Order Number Format,Formato numero ordine
+Settings,Impostazioni
+About Page,Pagina Informazioni
+About,Informazioni
+Numbering,Numerazione
+Number of Digits,Numero di cifre
+"Digits of the counter in order, invoice, shipment and credit memo numbers (4 to 12, Magento default 9). The store prefix comes before them. Applies to new numbers only; existing numbers do not change.","Cifre del contatore nei numeri di ordine, fattura, spedizione e nota di credito (da 4 a 12, predefinito di Magento 9). Il prefisso del negozio le precede. Vale solo per i nuovi numeri; quelli esistenti non cambiano."
+Number of digits must be a whole number from %1 to %2.,Il numero di cifre deve essere un intero da %1 a %2.
+What it does,Cosa fa
+Shorter order numbers,Numeri d'ordine più corti
+"Sets how many digits the counter of order, invoice, shipment and credit memo numbers has (Magento uses 9).","Imposta quante cifre ha il contatore dei numeri di ordine, fattura, spedizione e nota di credito (Magento ne usa 9)."
+Existing numbers stay,I numeri esistenti restano
+Only new numbers use the new length; numbers already issued do not change.,Solo i nuovi numeri usano la nuova lunghezza; i numeri già emessi non cambiano.

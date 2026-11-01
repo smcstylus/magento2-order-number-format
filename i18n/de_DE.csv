@@ -1,0 +1,15 @@
+SMCstylus Order Number Format - About,SMCstylus Bestellnummernformat - Info
+SMCstylus Modules,SMCstylus Module
+Order Number Format,Bestellnummernformat
+Settings,Einstellungen
+About Page,Info-Seite
+About,Über
+Numbering,Nummerierung
+Number of Digits,Anzahl der Ziffern
+"Digits of the counter in order, invoice, shipment and credit memo numbers (4 to 12, Magento default 9). The store prefix comes before them. Applies to new numbers only; existing numbers do not change.","Ziffern des Zählers in Bestell-, Rechnungs-, Liefer- und Gutschriftnummern (4 bis 12, Magento-Standard 9). Das Shop-Präfix steht davor. Gilt nur für neue Nummern; bestehende Nummern ändern sich nicht."
+Number of digits must be a whole number from %1 to %2.,Die Anzahl der Ziffern muss eine ganze Zahl von %1 bis %2 sein.
+What it does,Was es macht
+Shorter order numbers,Kürzere Bestellnummern
+"Sets how many digits the counter of order, invoice, shipment and credit memo numbers has (Magento uses 9).","Legt fest, wie viele Ziffern der Zähler von Bestell-, Rechnungs-, Liefer- und Gutschriftnummern hat (Magento verwendet 9)."
+Existing numbers stay,Bestehende Nummern bleiben
+Only new numbers use the new length; numbers already issued do not change.,Nur neue Nummern verwenden die neue Länge; bereits vergebene Nummern ändern sich nicht.

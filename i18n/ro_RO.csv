@@ -1,0 +1,15 @@
+SMCstylus Order Number Format - About,SMCstylus Format număr comandă - Despre
+SMCstylus Modules,Module SMCstylus
+Order Number Format,Format număr comandă
+Settings,Setări
+About Page,Pagina Despre
+About,Despre
+Numbering,Numerotare
+Number of Digits,Număr de cifre
+"Digits of the counter in order, invoice, shipment and credit memo numbers (4 to 12, Magento default 9). The store prefix comes before them. Applies to new numbers only; existing numbers do not change.","Cifrele contorului din numerele de comandă, factură, livrare și notă de credit (4 până la 12, implicit Magento 9). Prefixul magazinului vine înaintea lor. Se aplică doar numerelor noi; cele existente nu se schimbă."
+Number of digits must be a whole number from %1 to %2.,Numărul de cifre trebuie să fie un număr întreg de la %1 la %2.
+What it does,Ce face
+Shorter order numbers,Numere de comandă mai scurte
+"Sets how many digits the counter of order, invoice, shipment and credit memo numbers has (Magento uses 9).","Stabilește câte cifre are contorul numerelor de comandă, factură, livrare și notă de credit (Magento folosește 9)."
+Existing numbers stay,Numerele existente rămân
+Only new numbers use the new length; numbers already issued do not change.,Doar numerele noi folosesc lungimea nouă; numerele deja emise nu se schimbă.

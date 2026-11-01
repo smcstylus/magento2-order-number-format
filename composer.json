@@ -1,0 +1,77 @@
+{
+    "name": "smcstylus/module-order-number-format",
+    "description": "SMCstylus Order Number Format (Magento 2) – sets the number of digits of order, invoice, shipment and credit memo numbers from the admin.",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "MIT",
+    "require": {
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
+        "magento/framework": "*",
+        "magento/module-sales-sequence": "*",
+        "smcstylus/module-main-core": ">=1.19.0"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "SMCstylus\\OrderNumberFormat\\": ""
+        }
+    },
+    "authors": [
+        {
+            "name": "Mihai Calin Simion",
+            "email": "simion.mihai.calin@gmail.com",
+            "homepage": "https://smcstylus.com",
+            "role": "Lead Developer"
+        },
+        {
+            "name": "SMCstylus Dev Team",
+            "homepage": "https://www.smcstylus.com/",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/smcstylus/magento2-order-number-format/issues",
+        "source": "https://github.com/smcstylus/magento2-order-number-format"
+    },
+    "homepage": "https://github.com/smcstylus/magento2-order-number-format",
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "extra": {
+        "map": [
+            [
+                "*",
+                "SMCstylus/OrderNumberFormat"
+            ]
+        ],
+        "smcstylus": {
+            "icon_class": "ri-hashtag",
+            "menu_group": "checkout",
+            "urls": {
+                "repository": "https://github.com/smcstylus/magento2-order-number-format",
+                "docs": "https://github.com/smcstylus/magento2-order-number-format#readme",
+                "changelog": "https://github.com/smcstylus/magento2-order-number-format/blob/main/CHANGELOG.md"
+            },
+            "release_date": "2026-11-01",
+            "magento": {
+                "min": "2.4.6-p6",
+                "maxTested": "2.4.6-p15"
+            },
+            "php": {
+                "min": "8.1",
+                "maxTested": "8.1"
+            },
+            "requires": [
+                "SMCstylus_MainCore>=1.19.0"
+            ],
+            "keywords": [
+                "magento2",
+                "order",
+                "number",
+                "sequence",
+                "smcstylus"
+            ]
+        }
+    }
+}
