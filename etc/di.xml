@@ -14,4 +14,7 @@
     <!-- Magento builds every order, invoice, shipment and credit memo number through this interface. -->
     <preference for="Magento\Framework\DB\Sequence\SequenceInterface"
                 type="SMCstylus\OrderNumberFormat\Model\Sequence"/>
+    <!-- SequenceFactory creates the concrete class, not the interface: without this the setting never applied. -->
+    <preference for="Magento\SalesSequence\Model\Sequence"
+                type="SMCstylus\OrderNumberFormat\Model\Sequence"/>
 </config>

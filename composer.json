@@ -2,7 +2,7 @@
     "name": "smcstylus/module-order-number-format",
     "description": "SMCstylus Order Number Format (Magento 2) – sets the number of digits of order, invoice, shipment and credit memo numbers from the admin.",
     "type": "magento2-module",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "license": "MIT",
     "require": {
         "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
@@ -53,7 +53,7 @@
                 "docs": "https://github.com/smcstylus/magento2-order-number-format#readme",
                 "changelog": "https://github.com/smcstylus/magento2-order-number-format/blob/main/CHANGELOG.md"
             },
-            "release_date": "2026-11-01",
+            "release_date": "2026-11-03",
             "magento": {
                 "min": "2.4.6-p6",
                 "maxTested": "2.4.6-p15"
